@@ -1,0 +1,49 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/ragnarok",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/ragnarok/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/demo",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/demo/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/workspace",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/workspace/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/ragnarok/demo",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/ragnarok/demo/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/ragnarok/workspace",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/ragnarok/workspace/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/ragnarok/:path*",
+      "destination": "/:path*"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+Query_Engine/tesla-env/
+Query_Engine/unstructured_env/
+clients/pdf_gpt_tokenizer/venv/
+
+# Local outputs
+tesla_finance_output/
+qdrant_data/
+*.sqlite3
+*.log
+
+# OS / editors
+.DS_Store
+
+# Local tooling artifacts
+.cache/
+.RData
+.Rhistory
+.Rapp.history

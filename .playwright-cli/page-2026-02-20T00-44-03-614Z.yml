@@ -1,0 +1,74 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: Tesla RAGNAROK Console
+      - heading "Financial RAG Workbench" [level=1] [ref=e7]
+      - paragraph [ref=e8]: "Grounded Q&A pipeline: retrieval, evidence pack, and answer synthesis with runtime telemetry."
+      - link "baitech.studio" [ref=e9] [cursor=pointer]:
+        - /url: https://baitech.studio
+    - generic [ref=e10]: Booting
+  - generic [ref=e12]:
+    - complementary [ref=e13]:
+      - generic [ref=e14]:
+        - heading "Ask a question" [level=2] [ref=e15]
+        - paragraph [ref=e16]:
+          - text: Use
+          - strong [ref=e17]: Cmd/Ctrl + Enter
+          - text: to run quickly.
+        - 'textbox "Ex: Compare Tesla operating margin between 2023-Q4 and 2024-Q4 with concrete evidence." [ref=e18]': What was Tesla revenue in 2024 Q4 and what evidence supports it?
+        - generic [ref=e19]:
+          - button "What was Tesla revenue in 2024 Q4 and what evidence supports it?" [ref=e20] [cursor=pointer]
+          - button "Compare gross margin between 2023 Q4 and 2024 Q4." [ref=e21] [cursor=pointer]
+          - button "Which metrics are available for 2024 and from which sources?" [ref=e22] [cursor=pointer]
+          - button "Explain free cash flow trend from 2021 to 2024 with evidence ta…" [ref=e23] [cursor=pointer]
+        - generic [ref=e24]:
+          - button "Clear" [ref=e25] [cursor=pointer]
+          - button "Run Query" [ref=e26] [cursor=pointer]
+      - generic [ref=e27]:
+        - heading "Runtime Snapshot" [level=3] [ref=e28]
+        - generic [ref=e29]:
+          - generic [ref=e30]:
+            - generic [ref=e31]: LLM
+            - strong [ref=e32]: unknown
+          - generic [ref=e33]:
+            - generic [ref=e34]: Queries
+            - strong [ref=e35]: "-"
+          - generic [ref=e36]:
+            - generic [ref=e37]: Failures
+            - strong [ref=e38]: "-"
+          - generic [ref=e39]:
+            - generic [ref=e40]: Rate limited
+            - strong [ref=e41]: "-"
+          - generic [ref=e42]:
+            - generic [ref=e43]: Cache hit
+            - strong [ref=e44]: "-"
+          - generic [ref=e45]:
+            - generic [ref=e46]: P50
+            - strong [ref=e47]: "-"
+          - generic [ref=e48]:
+            - generic [ref=e49]: P95
+            - strong [ref=e50]: "-"
+          - generic [ref=e51]:
+            - generic [ref=e52]: Uptime
+            - strong [ref=e53]: "-"
+      - generic [ref=e54]:
+        - heading "Backend timings (avg)" [level=3] [ref=e55]
+        - generic [ref=e56]:
+          - generic [ref=e58]:
+            - generic [ref=e59]: Parse
+            - strong [ref=e60]: "-"
+          - generic [ref=e63]:
+            - generic [ref=e64]: Retrieve
+            - strong [ref=e65]: "-"
+          - generic [ref=e68]:
+            - generic [ref=e69]: Generate
+            - strong [ref=e70]: "-"
+    - generic [ref=e72]:
+      - generic [ref=e73]:
+        - heading "Conversation" [level=2] [ref=e74]
+        - generic [ref=e75]: 0 message
+      - paragraph [ref=e78]: No query yet. Run a prompt to start financial retrieval and evidence grounding.
+  - generic [ref=e79]:
+    - generic [ref=e80]: BAI Tech Studio
+    - link "Mentions légales" [ref=e81] [cursor=pointer]:
+      - /url: /ragnarok/mentions-legales.html

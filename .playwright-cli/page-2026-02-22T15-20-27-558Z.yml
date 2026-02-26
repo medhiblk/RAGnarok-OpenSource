@@ -1,0 +1,125 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - navigation [ref=e5]:
+      - generic [ref=e6]:
+        - img [ref=e8]
+        - text: Financial AI
+      - generic [ref=e13]:
+        - link "Produit" [ref=e14] [cursor=pointer]:
+          - /url: "#"
+        - link "Use Cases" [ref=e15] [cursor=pointer]:
+          - /url: "#"
+        - link "Baitech Studio ↗" [ref=e16] [cursor=pointer]:
+          - /url: https://baitech.studio
+        - link "LinkedIn ↗" [ref=e17] [cursor=pointer]:
+          - /url: https://linkedin.com
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - button "FR" [ref=e20] [cursor=pointer]
+          - button "EN" [ref=e21] [cursor=pointer]
+        - button "Try Demo →" [ref=e22] [cursor=pointer]
+    - generic [ref=e23]:
+      - generic [ref=e25]: Financial AI Analyst — Dataset Tesla 2010–2024
+      - heading "Posez vos questions financières. Obtenez des preuves instantanées." [level=1] [ref=e27]:
+        - text: Posez vos questions financières.
+        - emphasis [ref=e28]: Obtenez des preuves instantanées.
+      - paragraph [ref=e29]: Interrogez 76 rapports Tesla avec citations exactes. Résultats sourcés, page par page. Toujours.
+      - generic [ref=e30]:
+        - button "Try Tesla Demo →" [ref=e31] [cursor=pointer]
+        - button "Upload my PDFs" [ref=e32] [cursor=pointer]
+    - generic [ref=e34]:
+      - generic [ref=e35]:
+        - generic [ref=e36]:
+          - text: "76"
+          - subscript
+        - generic [ref=e37]: Rapports analysables
+        - generic [ref=e38]: 10-K & Shareholder Letters
+      - generic [ref=e39]:
+        - generic [ref=e40]:
+          - text: "14"
+          - subscript [ref=e41]: ans
+        - generic [ref=e42]: Historique complet
+        - generic [ref=e43]: 2010 – 2024
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - text: ~600
+          - subscript [ref=e46]: h
+        - generic [ref=e47]: De recherche évitées
+        - generic [ref=e48]: Estimation · ~4 min/page
+    - generic [ref=e50]:
+      - generic [ref=e51]: Comment ça marche
+      - heading "Trois étapes. Aucune configuration." [level=2] [ref=e52]
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - generic [ref=e56]: "1"
+          - heading "Indexez" [level=3] [ref=e57]
+          - paragraph [ref=e58]: Chargez vos PDF ou utilisez la base Tesla prête à l'emploi.
+        - generic [ref=e59]:
+          - generic [ref=e60]: "2"
+          - heading "Interrogez" [level=3] [ref=e61]
+          - paragraph [ref=e62]: Posez votre question en langage naturel. Comparez, cherchez, auditez.
+        - generic [ref=e63]:
+          - generic [ref=e64]: "3"
+          - heading "Vérifiez" [level=3] [ref=e65]
+          - paragraph [ref=e66]: Chaque réponse cite la page et le document source exact.
+    - generic [ref=e68]:
+      - generic [ref=e69]: Pour qui
+      - heading "Conçu pour l'exigence métier" [level=2] [ref=e70]
+      - generic [ref=e71]:
+        - generic [ref=e72]: Analystes Equity & Research
+        - generic [ref=e73]: CFOs & Équipes FP&A
+        - generic [ref=e74]: Gérants de Portefeuilles
+        - generic [ref=e75]: Consultants en Stratégie
+    - generic [ref=e77]:
+      - generic [ref=e78]: Use Cases
+      - heading "Ce que vous pouvez faire maintenant" [level=2] [ref=e79]
+      - list [ref=e80]:
+        - listitem [ref=e81]:
+          - generic [ref=e82]: 📊
+          - generic [ref=e83]:
+            - generic [ref=e84]: Comparaison multi-périodes
+            - generic [ref=e85]: Comparez une marge brute sur 3 ans en quelques mots.
+        - listitem [ref=e86]:
+          - generic [ref=e87]: 🔍
+          - generic [ref=e88]:
+            - generic [ref=e89]: Audit de nouveaux risques
+            - generic [ref=e90]: Identifiez les nouveaux facteurs de risque dans le dernier 10-K.
+        - listitem [ref=e91]:
+          - generic [ref=e92]: 💬
+          - generic [ref=e93]:
+            - generic [ref=e94]: Analyse du discours
+            - generic [ref=e95]: Suivez l'évolution du ton du management sur 5 ans.
+        - listitem [ref=e96]:
+          - generic [ref=e97]: ⚡
+          - generic [ref=e98]:
+            - generic [ref=e99]: KPI instantané
+            - generic [ref=e100]: Trouvez une marge trimestrielle précise sans ouvrir un PDF.
+        - listitem [ref=e101]:
+          - generic [ref=e102]: 🎓
+          - generic [ref=e103]:
+            - generic [ref=e104]: Onboarding junior
+            - generic [ref=e105]: Maîtriser 14 ans d'historique Tesla en une journée.
+    - generic [ref=e106]:
+      - heading "Prêt à tester ?" [level=2] [ref=e107]
+      - paragraph [ref=e108]: Aucun compte requis. La démo Tesla est disponible immédiatement.
+      - generic [ref=e109]:
+        - button "Try Tesla Demo →" [ref=e110] [cursor=pointer]
+        - button "Upload my PDFs" [ref=e111] [cursor=pointer]
+    - contentinfo [ref=e112]:
+      - generic [ref=e113]: © 2025 BAI Tech Studio
+      - generic [ref=e114]:
+        - link "baitech.studio ↗" [ref=e115] [cursor=pointer]:
+          - /url: https://baitech.studio
+        - link "LinkedIn ↗" [ref=e116] [cursor=pointer]:
+          - /url: https://linkedin.com
+        - link "Mentions légales" [ref=e117] [cursor=pointer]:
+          - /url: /ragnarok/mentions-legales.html
+  - generic [ref=e118]:
+    - paragraph [ref=e119]:
+      - text: Nous utilisons des cookies pour améliorer votre expérience.
+      - link "En savoir plus" [ref=e120] [cursor=pointer]:
+        - /url: /ragnarok/mentions-legales.html
+      - text: .
+    - generic [ref=e121]:
+      - button "Refuser" [ref=e122] [cursor=pointer]
+      - button "Accepter" [ref=e123] [cursor=pointer]

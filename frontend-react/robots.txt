@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# API endpoints should not be indexed
+Disallow: /query
+Disallow: /health
+Disallow: /metrics
+
+Sitemap: https://baitech.studio/ragnarok/sitemap.xml

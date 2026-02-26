@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tesla RAGNAROK Alt UI</title>
+    <style>
+      :root {
+        --bg: #0c1218;
+        --panel: #111a22;
+        --panel-2: #162432;
+        --line: #28445e;
+        --text: #e8f2fb;
+        --muted: #a4b7ca;
+        --accent: #2ec4b6;
+        --danger: #ff6b6b;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+        background: radial-gradient(1200px 700px at 10% -20%, #16354a 0%, var(--bg) 45%);
+        color: var(--text);
+      }
+
+      .page {
+        max-width: 1300px;
+        margin: 0 auto;
+        padding: 24px;
+      }
+
+      .hero {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        align-items: start;
+        margin-bottom: 18px;
+      }
+
+      .hero h1 {
+        margin: 0 0 8px;
+        font-size: 28px;
+      }
+
+      .hero p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .pill {
+        padding: 10px 14px;
+        border-radius: 999px;
+        border: 1px solid var(--line);
+        background: rgba(255, 255, 255, 0.04);
+        color: var(--muted);
+        white-space: nowrap;
+      }
+
+      .layout {
+        display: grid;
+        grid-template-columns: 340px 1fr;
+        gap: 14px;
+      }
+
+      .card {
+        border: 1px solid var(--line);
+        background: linear-gradient(180deg, var(--panel), var(--panel-2));
+        border-radius: 14px;
+        padding: 14px;
+      }
+
+      .card h2 {
+        margin: 0 0 10px;
+        font-size: 15px;
+      }
+
+      .field {
+        display: grid;
+        gap: 6px;
+        margin-bottom: 10px;
+      }
+
+      .field label {
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      input,
+      select,
+      textarea,
+      button {
+        border-radius: 10px;
+        border: 1px solid var(--line);
+        background: #0f1821;
+        color: var(--text);
+        font: inherit;
+      }
+
+      input,
+      select,
+      textarea {
+        padding: 10px 11px;
+      }
+
+      textarea {
+        min-height: 110px;
+        resize: vertical;
+      }
+
+      button {
+        cursor: pointer;
+        padding: 10px 12px;
+      }
+
+      .btn-primary {
+        background: #143247;
+        border-color: #266388;
+      }
+
+      .btn-row {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+
+      .small {
+        font-size: 12px;
+        color: var(--muted);
+      }
+
+      .workspace {
+        display: grid;
+        gap: 12px;
+      }
+
+      .answer {
+        white-space: pre-wrap;
+        background: #0c151d;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 10px;
+        min-height: 90px;
+      }
+
+      .status-ok {
+        color: #63e6be;
+      }
+
+      .status-error {
+        color: var(--danger);
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 13px;
+      }
+
+      th,
+      td {
+        border-bottom: 1px solid #1f3448;
+        text-align: left;
+        padding: 7px 6px;
+        vertical-align: top;
+      }
+
+      th {
+        color: #b9cfe1;
+        font-weight: 600;
+      }
+
+      .split {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px;
+      }
+
+      .chip {
+        border: 1px solid #2a4a64;
+        background: #132535;
+        border-radius: 999px;
+        padding: 6px 10px;
+        font-size: 12px;
+      }
+
+      @media (max-width: 980px) {
+        .layout {
+          grid-template-columns: 1fr;
+        }
+
+        .split {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <div>
+          <h1>Tesla RAGNAROK Alt Frontend</h1>
+          <p>Alternative operator UI for query, evidence, audit signals, and ingestion jobs.</p>
+        </div>
+        <div id="health-pill" class="pill">Booting...</div>
+      </section>
+
+      <section class="layout">
+        <aside class="card">
+          <h2>Connection</h2>
+          <div class="field">
+            <label for="api-base">Backend URL</label>
+            <input id="api-base" type="text" placeholder="http://127.0.0.1:8000" />
+          </div>
+          <div class="btn-row">
+            <button id="save-base" class="btn-primary" type="button">Save URL</button>
+            <button id="check-health" type="button">Check Health</button>
+          </div>
+          <p id="health-text" class="small"></p>
+
+          <hr style="border: 0; border-top: 1px solid #23415a; margin: 14px 0" />
+
+          <h2>Query Controls</h2>
+          <div class="field">
+            <label for="provider">LLM Provider (optional)</label>
+            <input id="provider" type="text" placeholder="openai | ollama | mistral | cohere | anthropic | gemini" />
+          </div>
+          <div class="field">
+            <label for="model">LLM Model (optional)</label>
+            <input id="model" type="text" placeholder="provider default" />
+          </div>
+          <div class="field">
+            <label for="role">Analysis Role</label>
+            <select id="role">
+              <option value="cfo">CFO</option>
+              <option value="auditor">Auditor</option>
+              <option value="hedge_fund_pm">Hedge Fund PM</option>
+              <option value="controller">Controller</option>
+            </select>
+          </div>
+          <div class="chips">
+            <button class="chip sample" data-q="Compare gross margin between 2023 Q4 and 2024 Q4.">Gross Margin</button>
+            <button class="chip sample" data-q="What was Tesla revenue in 2024 Q4 with evidence?">Revenue Q4 2024</button>
+            <button class="chip sample" data-q="Which KPI rows are available for 2024?">KPI coverage</button>
+          </div>
+
+          <hr style="border: 0; border-top: 1px solid #23415a; margin: 14px 0" />
+
+          <h2>PDF Ingestion</h2>
+          <div class="field">
+            <label for="ingest-key">x-ingest-key (optional)</label>
+            <input id="ingest-key" type="password" placeholder="Required only if backend enforces INGEST_API_KEY" />
+          </div>
+          <div class="field">
+            <label for="pdf-file">PDF File</label>
+            <input id="pdf-file" type="file" accept="application/pdf,.pdf" />
+          </div>
+          <div class="btn-row">
+            <button id="upload-pdf" class="btn-primary" type="button">Upload PDF</button>
+            <button id="refresh-job" type="button">Refresh Job</button>
+          </div>
+          <p id="ingest-status" class="small"></p>
+        </aside>
+
+        <section class="workspace">
+          <article class="card">
+            <h2>Ask</h2>
+            <div class="field">
+              <label for="question">Question</label>
+              <textarea id="question" placeholder="Ask a financial question grounded on indexed Tesla documents..."></textarea>
+            </div>
+            <div class="btn-row">
+              <button id="run-query" class="btn-primary" type="button">Run Query</button>
+              <button id="clear-output" type="button">Clear Output</button>
+            </div>
+            <p id="query-status" class="small"></p>
+          </article>
+
+          <article class="card">
+            <h2>Answer</h2>
+            <div id="answer-box" class="answer">No answer yet.</div>
+            <p id="meta-box" class="small"></p>
+          </article>
+
+          <div class="split">
+            <article class="card">
+              <h2>Evidence</h2>
+              <table id="evidence-table">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Source</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </article>
+
+            <article class="card">
+              <h2>Audit Findings</h2>
+              <table id="audit-table">
+                <thead>
+                  <tr>
+                    <th>Severity</th>
+                    <th>Metric</th>
+                    <th>Period</th>
+                    <th>Message</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </article>
+          </div>
+
+          <article class="card">
+            <h2>Structured KPIs</h2>
+            <table id="kpi-table">
+              <thead>
+                <tr>
+                  <th>Period</th>
+                  <th>Metric</th>
+                  <th>Value</th>
+                  <th>Unit</th>
+                  <th>Source</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="./ragnarok-alt.js"></script>
+  </body>
+</html>

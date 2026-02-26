@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Tesla RAGNAROK AI Financial Analyst Demo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d7d73" />
+      <stop offset="55%" stop-color="#0f5e9a" />
+      <stop offset="100%" stop-color="#e0662d" />
+    </linearGradient>
+    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.45" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect x="70" y="72" width="1060" height="486" rx="28" fill="#ffffff" fill-opacity="0.12" stroke="url(#line)" />
+
+  <text x="110" y="170" fill="#f3fbff" font-family="Bricolage Grotesque, Segoe UI, Arial, sans-serif" font-size="34" font-weight="600" letter-spacing="1.2">
+    BAI TECH STUDIO
+  </text>
+  <text x="110" y="280" fill="#ffffff" font-family="Bricolage Grotesque, Segoe UI, Arial, sans-serif" font-size="84" font-weight="800">
+    Tesla RAGNAROK
+  </text>
+  <text x="110" y="352" fill="#eef7ff" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="32" font-weight="500">
+    AI Financial Analyst Demo
+  </text>
+  <text x="110" y="444" fill="#f4fbff" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="26">
+    Evidence-grounded KPI retrieval | Vector + Truth Layer
+  </text>
+
+  <text x="110" y="520" fill="#ffffff" fill-opacity="0.94" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="24">
+    https://baitech.studio
+  </text>
+</svg>
